@@ -1,23 +1,37 @@
-# Hi I'm Shahriyar 😁
+# Hi, I'm Shahriyar 👋
 
-I am a Computer Science student. Living in Bangladesh 🇧🇩 \
-I am a full-stack web developer with knowledge of Python and JavaScript
+Full-stack developer based in Dhaka, Bangladesh 🇧🇩.
+I build web apps in TypeScript, and lately a lot of Linux desktop tools in Rust and Go.
 
-```py
-class Shahriyar:
-    """Whoami?"""
-    name: str = "Md Shahriyar Alam"
-    age: int = 24
-    profession: str = "Student and Web Instructor"
-    country: str = "Bangladesh"
-    hobby: str = "Web Development, Python Programming"
-```
+🌐 [shahriyar.dev](https://shahriyar.dev)
 
-### Skills
+### What I'm building
 
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
+**Linux & desktop**
+- [kinora](https://github.com/shahriyardx/kinora) · Video player with a poster library, live TV and Skip Intro
+- [brightctrl](https://github.com/shahriyardx/brightctrl) · Monitor brightness control over DDC/CI
+- [headroom](https://github.com/shahriyardx/headroom) · Small, fast disk cleaner for developers
+
+**Web & self-hosted**
+- [webrerun](https://github.com/shahriyardx/webrerun) · Self-hosted session replay
+- [weirdvault](https://github.com/shahriyardx/weirdvault) · Zero-install web SSH client
+- [mails](https://github.com/shahriyardx/mails) · Your own email platform, on your own domains
+
+**Python**
+- [easy-pil](https://github.com/shahriyardx/easy-pil) · Makes common Pillow tasks easy
+- [dismusic](https://github.com/shahriyardx/dismusic) · Music cog for Discord bots
+
+### Tools
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)&nbsp;
 ![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
+![Next.js](https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=nextdotjs)&nbsp;
 ![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
+![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
+![Rust](https://img.shields.io/badge/-Rust-05122A?style=flat&logo=rust)&nbsp;
+![Go](https://img.shields.io/badge/-Go-05122A?style=flat&logo=go)&nbsp;
+![Kotlin](https://img.shields.io/badge/-Kotlin-05122A?style=flat&logo=kotlin)&nbsp;
+![Qt](https://img.shields.io/badge/-Qt-05122A?style=flat&logo=qt)&nbsp;
+![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)&nbsp;
+![Cloudflare](https://img.shields.io/badge/-Cloudflare-05122A?style=flat&logo=cloudflare)&nbsp;
+![Linux](https://img.shields.io/badge/-Linux-05122A?style=flat&logo=linux)
