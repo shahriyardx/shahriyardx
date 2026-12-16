@@ -8,7 +8,7 @@ I build web apps in TypeScript, and lately a lot of Linux desktop tools in Rust 
 ### What I'm building
 
 **Linux & desktop**
-- [kinora](https://github.com/shahriyardx/kinora) · Video player with a poster library, live TV and Skip Intro
+- [kinora](https://github.com/shahriyardx/kinora) · Free video player for Mac, Windows and Linux
 - [brightctrl](https://github.com/shahriyardx/brightctrl) · Monitor brightness control over DDC/CI
 - [headroom](https://github.com/shahriyardx/headroom) · Small, fast disk cleaner for developers
 
