@@ -13,8 +13,7 @@ I build web apps in TypeScript, and lately a lot of Linux desktop tools in Rust 
 - [headroom](https://github.com/shahriyardx/headroom) · Small, fast disk cleaner for developers
 
 **Web & self-hosted**
-- [webrerun](https://github.com/shahriyardx/webrerun) · Self-hosted session replay
-- [weirdvault](https://github.com/shahriyardx/weirdvault) · Zero-install web SSH client
+- [webrerun](https://github.com/shahriyardx/webrerun) · Self-hosted session replay that uses very little RAM
 - [mails](https://github.com/shahriyardx/mails) · Your own email platform, on your own domains
 
 **Python**
