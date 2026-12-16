@@ -7,18 +7,15 @@ I build web apps in TypeScript, and lately a lot of Linux desktop tools in Rust 
 
 ### What I'm building
 
-**Linux & desktop**
+- [serve](https://github.com/serve-bd/serve) · Deploy apps, databases and services on your own servers
 - [kinora](https://github.com/shahriyardx/kinora) · Free video player for Mac, Windows and Linux
 - [brightctrl](https://github.com/shahriyardx/brightctrl) · Monitor brightness control over DDC/CI
 - [headroom](https://github.com/shahriyardx/headroom) · Small, fast disk cleaner for developers
-
-**Web & self-hosted**
 - [webrerun](https://github.com/shahriyardx/webrerun) · Self-hosted session replay that uses very little RAM
 - [mails](https://github.com/shahriyardx/mails) · Your own email platform, on your own domains
-
-**Python**
 - [easy-pil](https://github.com/shahriyardx/easy-pil) · Makes common Pillow tasks easy
 - [dismusic](https://github.com/shahriyardx/dismusic) · Music cog for Discord bots
+- [betterspread](https://github.com/shahriyardx/betterspread) · Async wrapper around gspread for Google Sheets
 
 ### Tools
 
