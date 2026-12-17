@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme.serve.bd/user/shahriyardx/calendar.svg?theme=signal&amp;size=wide" /><img alt="Contribution calendar for shahriyardx" src="https://readme.serve.bd/user/shahriyardx/calendar.svg?theme=mono&amp;size=wide" /></picture>
+
 # Hi, I'm Shahriyar 👋
 
 Full-stack developer based in Dhaka, Bangladesh 🇧🇩.
@@ -16,6 +18,12 @@ I build web apps in TypeScript, and lately a lot of Linux desktop tools in Rust 
 - [easy-pil](https://github.com/shahriyardx/easy-pil) · Makes common Pillow tasks easy
 - [dismusic](https://github.com/shahriyardx/dismusic) · Music cog for Discord bots
 - [betterspread](https://github.com/shahriyardx/betterspread) · Async wrapper around gspread for Google Sheets
+
+### On GitHub
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme.serve.bd/user/shahriyardx/stars.svg?header=off&amp;theme=signal&amp;size=pair" /><img width="49%" alt="Stars earned for shahriyardx" src="https://readme.serve.bd/user/shahriyardx/stars.svg?header=off&amp;theme=mono&amp;size=pair" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme.serve.bd/user/shahriyardx/30days.svg?header=off&amp;theme=signal&amp;size=pair" /><img width="49%" alt="Last 30 days for shahriyardx" src="https://readme.serve.bd/user/shahriyardx/30days.svg?header=off&amp;theme=mono&amp;size=pair" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme.serve.bd/user/shahriyardx/languages.svg?header=off&amp;theme=signal&amp;size=pair" /><img width="49%" alt="Top languages for shahriyardx" src="https://readme.serve.bd/user/shahriyardx/languages.svg?header=off&amp;theme=mono&amp;size=pair" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme.serve.bd/user/shahriyardx/spotlight.svg?header=off&amp;theme=signal&amp;size=pair" /><img width="49%" alt="Repository spotlight for shahriyardx" src="https://readme.serve.bd/user/shahriyardx/spotlight.svg?header=off&amp;theme=mono&amp;size=pair" /></picture>
 
 ### Tools
 
